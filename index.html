@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Nandah Fit</title>
-<meta name="claude:search" content="Landing page de uma loja de roupas fitness femininas, com coleção de conjuntos, shorts, macaquinho e casaco, preços no cartão e no Pix, propósito da marca e botão para pedir pelo WhatsApp. Visual preto e rosé com fotos das peças em fundo nude. Também chamada de página de vendas ou vitrine de moda fitness.">
+<meta name="claude:search" content="Landing page de uma loja de roupas fitness femininas, com coleção de conjuntos, shorts, macaquinho e casaco, preços no cartão e no Pix, propósito da marca, botão para pedir pelo WhatsApp e rodapé com redes sociais. Visual preto e rosé com fotos das peças em fundo nude. Também chamada de página de vendas ou vitrine de moda fitness.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,14 +47,15 @@ nav .links a:hover{opacity:1;color:var(--rose)}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
 .hero h1{font-size:clamp(40px,6.4vw,84px);font-weight:800}
 .hero h1 span{background:linear-gradient(100deg,#f2cdbb,var(--rose) 40%,#a86c57);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:#cdbbb3;font-size:18px;margin:0 0 20px;max-width:36em}
+.hero p{color:#cdbbb3;font-size:18px;margin:0 0 12px;max-width:36em}
+.hero .motto{color:var(--rose);font:600 17px/1.4 Montserrat,sans-serif;margin-bottom:22px}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
 .arches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,2vw,24px);margin-top:clamp(32px,5vw,56px)}
 .arch{aspect-ratio:3/4.4;border-radius:999px 999px 0 0;overflow:hidden;background:#f0ddd0;border:2px solid #b77a6455;border-bottom:0}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 .arch:nth-child(even){margin-top:36px}
 .perks{background:var(--black);color:#f3e7df;border-top:1px solid #2a2220}
-.perks .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.perks .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
 .perk{padding:24px 20px;border-inline-start:1px solid #2a2220;display:flex;gap:14px;align-items:flex-start}
 .perk:first-child{border:0}
 .perk svg{width:30px;height:30px;flex:none;stroke:var(--rose);fill:none;stroke-width:1.6}
@@ -103,7 +104,7 @@ footer img{height:56px;width:auto}
 .social a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #4a3b37;color:#e6c3b2;transition:background .15s,color .15s,border-color .15s}
 .social a:hover{background:var(--rose);border-color:var(--rose);color:#1a0f0b}
 .social svg{width:22px;height:22px}
-@media(max-width:900px){.perks .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.perk:nth-child(3){border:0}.perk:nth-child(n+3){border-top:1px solid #2a2220}.how{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.how{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.hero .top,.purpose .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav .links{display:none}nav .btn{margin-inline-start:auto;min-height:44px;padding:10px 16px}.arches{grid-template-columns:repeat(2,minmax(0,1fr))}.arch:nth-child(n+3){display:none}.perks .wrap{grid-template-columns:minmax(0,1fr)}.perk{border:0!important;border-top:1px solid #2a2220!important;padding-inline:0}.perk:first-child{border-top:0!important}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card .info{padding:10px 10px 12px}.card h3{font-size:15px}.card .price strong{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
@@ -125,7 +126,8 @@ footer img{height:56px;width:auto}
     <div class="top">
       <h1>Vista seu <span>movimento.</span></h1>
       <div>
-        <p>Conjuntos, shorts e macaquinhos para mulheres que decidiram se movimentar por fora e por dentro. Tamanhos P, M e G, com preço especial no Pix.</p>
+        <p>Looks fitness que unem estilo, conforto e personalidade para acompanhar você em cada movimento.</p>
+        <p class="motto">Escolha seu look. Sinta-se bem. Movimente-se.</p>
         <div class="cta">
           <a class="btn rose" href="#colecao">Ver a coleção</a>
           <a class="btn ghost wa-link" href="#">Pedir pelo WhatsApp</a>
@@ -143,7 +145,6 @@ footer img{height:56px;width:auto}
 
 <section class="perks" aria-label="Vantagens">
   <div class="wrap">
-    <div class="perk"><svg viewBox="0 0 32 32"><path d="M16 3l11 11-11 15L5 14z"/><path d="M5 14h22M11 14l5 15 5-15M11 14l5-11 5 11"/></svg><div><b>Desconto no Pix</b><span>Até R$ 40 a menos pagando no Pix.</span></div></div>
     <div class="perk"><svg viewBox="0 0 32 32"><path d="M11 4l-7 4 3 6 3-1v15h12V13l3 1 3-6-7-4c-1 3-3 4-5 4s-4-1-5-4z"/></svg><div><b>Tamanhos P, M e G</b><span>Modelagem que acompanha o treino.</span></div></div>
     <div class="perk"><svg viewBox="0 0 32 32"><circle cx="11" cy="12" r="6"/><circle cx="21" cy="12" r="6"/><circle cx="16" cy="21" r="6"/></svg><div><b>Várias cores</b><span>Vinho, marinho, terra, verde militar e mais.</span></div></div>
     <div class="perk"><svg viewBox="0 0 32 32"><path d="M3 9h16v13H3zM19 13h6l4 5v4h-10z"/><circle cx="9" cy="24" r="2.5"/><circle cx="23" cy="24" r="2.5"/></svg><div><b class="sup">Entrega e troca</b><span>Envio para todo o Brasil e primeira troca grátis.<span class="pill">a confirmar</span></span></div></div>
