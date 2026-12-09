@@ -14,7 +14,7 @@ Esta é a **primeira versão** da landing page da Nandah Fit, loja de roupas fit
 
 - Número do WhatsApp e links do Instagram e do X
 - Política de entrega e troca
-- Domínio próprio da marca
+- Domínio próprio (nandahfit.com.br): DNS na Locaweb
 
 ## Tecnologia
 
