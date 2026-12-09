@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Nandah Fit</title>
-<meta name="claude:search" content="Landing page de uma loja de roupas fitness femininas, com coleção de conjuntos, shorts, macaquinho e casaco, preços no cartão e no Pix, propósito da marca, botão para pedir pelo WhatsApp e rodapé com WhatsApp e Instagram. Visual preto e rosé com fotos das peças em fundo nude. Também chamada de página de vendas ou vitrine de moda fitness.">
+<meta name="claude:search" content="Landing page de uma loja de roupas fitness femininas, com coleção de conjuntos, shorts, macaquinho e casaco, preço de cada peça, propósito da marca, botão para pedir pelo WhatsApp e rodapé com WhatsApp e Instagram. Visual preto e rosé com fotos das peças em fundo nude. Também chamada de página de vendas ou vitrine de moda fitness.">
 <!-- Segurança: se mudar o conteúdo do <script> no fim da página, recalcule o sha256 abaixo (senão o script é bloqueado). -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-MwSpO4T16pZyPyZpitIWpSDVNa9KeJiNaj6kMSyDpK8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-eNZ3hAc/Iv8hGGAjgQKtTGLILGWo/m7XTWkCObyg0+g='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -158,7 +158,7 @@ footer img{height:56px;width:auto}
     <div class="head">
       <div>
         <h2>Coleção</h2>
-        <p>Peças da coleção atual, com preço no cartão e no Pix. Toque em uma peça para pedir pelo WhatsApp.</p>
+        <p>Peças da coleção atual. Toque em uma peça para pedir pelo WhatsApp.</p>
       </div>
       <div class="chips" role="group" aria-label="Filtrar peças" id="chips"></div>
     </div>
@@ -219,17 +219,17 @@ footer img{height:56px;width:auto}
   const PHONE = '5521987768515';
   const wa = t => 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(t);
   const items = [
-    {id:'c11', n:'Conjunto Fit Pocket', t:'Legging', c:'339,90', p:'319,90'},
-    {id:'c15', n:'Conjunto Flash Bicolor', t:'Legging', c:'359,90', p:'319,90'},
-    {id:'c0',  n:'Conjunto Evolution', t:'Legging', c:'359,90', p:'339,90'},
-    {id:'c1',  n:'Conjunto Fit Live Energy', t:'Legging', c:'339,90', p:'319,90'},
-    {id:'c2',  n:'Conjunto Fit Live Essence', t:'Legging', c:'339,90', p:'319,90'},
-    {id:'c5',  n:'Conjunto Fit Amapo', t:'Legging', c:'339,90', p:'319,90'},
-    {id:'c6',  n:'Conjunto Fit Lisos', t:'Legging', c:'339,90', p:'319,90'},
-    {id:'c12', n:'Macaquinho Fit Charme', t:'Macaquinho', c:'239,90', p:'219,90'},
-    {id:'c7',  n:'Conjunto Short e Top Fit Lisos', t:'Short', c:'299,90', p:'279,90'},
-    {id:'c10', n:'Conjunto Top e Short Pocket', t:'Short', c:'299,90', p:'279,90'},
-    {id:'c9',  n:'Casaco Zipper Whear', t:'Casaco', c:'279,90', p:'249,90'}
+    {id:'c11', n:'Conjunto Fit Pocket', t:'Legging', c:'339,90'},
+    {id:'c15', n:'Conjunto Flash Bicolor', t:'Legging', c:'359,90'},
+    {id:'c0',  n:'Conjunto Evolution', t:'Legging', c:'359,90'},
+    {id:'c1',  n:'Conjunto Fit Live Energy', t:'Legging', c:'339,90'},
+    {id:'c2',  n:'Conjunto Fit Live Essence', t:'Legging', c:'339,90'},
+    {id:'c5',  n:'Conjunto Fit Amapo', t:'Legging', c:'339,90'},
+    {id:'c6',  n:'Conjunto Fit Lisos', t:'Legging', c:'339,90'},
+    {id:'c12', n:'Macaquinho Fit Charme', t:'Macaquinho', c:'239,90'},
+    {id:'c7',  n:'Conjunto Short e Top Fit Lisos', t:'Short', c:'299,90'},
+    {id:'c10', n:'Conjunto Top e Short Pocket', t:'Short', c:'299,90'},
+    {id:'c9',  n:'Casaco Zipper Whear', t:'Casaco', c:'279,90'}
   ];
   const types = ['Todas', 'Legging', 'Short', 'Macaquinho', 'Casaco'];
   const grid = document.getElementById('grid');
@@ -238,10 +238,10 @@ footer img{height:56px;width:auto}
   const render = () => {
     grid.innerHTML = items.filter(i => cur === 'Todas' || i.t === cur).map(i => `
       <article class="card">
-        <img src="img/${i.id}.jpg" loading="lazy" alt="${i.n}, R$ ${i.c} no cartão ou R$ ${i.p} no Pix">
+        <img src="img/${i.id}.jpg" loading="lazy" alt="${i.n}, R$ ${i.c}">
         <div class="info">
           <h3>${i.n}</h3>
-          <div class="price"><strong>R$ ${i.p}</strong><span>no Pix</span><s>R$ ${i.c}</s></div>
+          <div class="price"><strong>R$ ${i.c}</strong></div>
           <a class="btn rose" href="${wa('Oi! Tenho interesse no ' + i.n + '. Qual tamanho e cor vocês têm?')}" target="_blank" rel="noopener">Quero esse</a>
         </div>
       </article>`).join('');
